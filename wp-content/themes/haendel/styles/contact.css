@@ -1,0 +1,192 @@
+.contact{
+    display: flex;
+    flex-direction: row;
+    gap: 3rem;
+}
+
+.imgContact, .gegevens{
+    width: 50%;
+}
+
+.imgContact img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.gegevens{
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.gegevens article{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.gegevens article ul{
+    padding: 0;
+    list-style-type: none;
+}
+
+
+
+.gegevens article ul li{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.kopje li:first-of-type > p{
+    font-weight: 600;
+}
+
+.long-text {
+    word-break: break-word;    /* breekt lange woorden af */
+    overflow-wrap: break-word; /* moderne standaard */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 1100px) {
+.contact{
+    flex-direction: column;
+}
+
+.imgContact{
+    width: 100%;
+    height: 30vh;
+}
+
+.gegevens{
+    width: 100%;
+}
+  }
+
+
+
+
+
+/******************************************************************************/
+/* Contactformulier /* /* Contactformulier /* /* Contactformulier /* /* Contactformulier /* 
+/******************************************************************************/
+
+/* Rechter section titel + form */
+.contactFormulier{
+    margin: 5rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    
+}
+
+/* Formulier geheel */
+.contactFormulier form{
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    border-radius: var(--roundborder);
+    border: var(--border) var(--Rood);
+    padding: 2em;
+    flex: 1;
+}
+
+/* Invoerveld */
+/* .contactFormulier input,
+.contactFormulier textarea{
+    margin-bottom: 1.5rem;
+    background-color: var(--Lichtgrijs);
+    height: auto;
+    border: solid 0.08rem var(--Donkerblauw);
+    padding: 0.5rem;
+    font-family: Helvetica, Arial, sans-serif;
+    color: var(--Donkerblauw);
+    font-weight: 200;
+    font-size: 1rem;
+    width: -webkit-fill-available;
+    border: none;
+}
+
+
+input.wpcf7-form-control.wpcf7-submit.has-spinner {
+    font-size: 1rem;
+    font-weight: lighter;
+    line-height: 1.6rem;
+    color: var(--Wit);
+    background-color: var(--Rood);
+    padding: 0.6rem 2em;
+    border-radius: 10rem;
+    text-decoration: none;
+    width: fit-content;
+    border: var(--border) var(--Wit);
+    transition: 0.2s ease-in;
+
+    width: -webkit-fill-available;
+} */
+
+/* input.wpcf7-form-control.wpcf7-submit.has-spinner:hover {
+    background-color: var(--Wit);
+    border: var(--border) var(--Rood);
+    color: var(--Rood);
+}
+
+
+[type="checkbox"] {
+    width: 20px !important;
+}
+
+
+[data-name="your-name"] input {
+    border-radius: 0 1.5rem 0 0;
+} */
+
+/* Invoerveld: Bericht */
+/* .contactFormulier textarea{
+    height: 8rem;
+    margin-bottom: 1rem;
+    border-radius: 0 0 1.5rem 1.5rem;
+} */
+
+/* Kopje */
+/* .contactFormulier label{
+    padding-left: 0.5rem;
+    font-family: Helvetica, Arial, sans-serif;
+} */
+
+/* Privacy checkbox + text */
+/* .contactFormulier label:nth-of-type(4){
+    display: flex;
+    gap: 1rem;
+    padding: 0;
+    align-items: center;
+    margin-bottom: 2rem;
+} */
+
+/* checkbox */
+/* input#privacy{
+    accent-color: var(--Donkerblauw);
+    margin: 0;
+
+    width: 1.5rem; 
+    height: 1.5rem; 
+} */
+
+/* .redBtn.form{
+    width: auto;
+} */

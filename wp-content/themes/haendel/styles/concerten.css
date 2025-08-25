@@ -1,0 +1,101 @@
+.concerthistorie ul li img {
+    height:30rem;
+    object-fit: cover;
+    width: 100%;
+    transition: transform 0.5s ease; /* Zorgt voor een vloeiende overgang */
+    margin-bottom: 1rem;
+}
+
+.concerthistorie{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.concerthistorie section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* .swiper.posterHistorie{
+    background-color: aqua;
+} */
+
+.posterhistorie {
+    cursor: pointer;
+}
+/* 
+.sliderPosterHistorie{
+    margin-top: 10rem;
+} */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    padding-top: 100px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.modal-content {
+    margin: auto;
+    display: block;
+    max-width: 80%;
+}
+
+.close {
+    position: absolute;
+    top: 120px;
+    right: 35px;
+    color: #fff;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+@media (min-width: 758px) {
+    .modal-content {
+        height: 100%;
+    }
+}
+
+@media (max-width: 758px) {
+    .swiper-slide.posterhistorie {
+        flex-direction: column;
+    }
+
+    .close {
+        top: 30px;
+    }
+
+    .modal {
+        margin-top: 80px;
+    }
+    .modal-content {
+        max-width: 90%;
+    }
+}
+
+.hidden-item {
+    display: none;
+}
+
+/* .view-all-btn {
+    cursor: pointer;
+    background: none;
+    border: 2px solid #000;
+    padding: 10px 20px;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+}
+
+.view-all-btn:hover {
+    background: #000;
+    color: #fff;
+} */

@@ -1,0 +1,1454 @@
+/* CSS */
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  margin: 0;
+  scroll-behavior: smooth;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-padding-top: 90px;
+}
+
+.max-width {
+  max-width: 1280px;
+  padding: 5rem 1.5rem;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+}
+
+.bg_transparant_lichtgroen {
+  background-color: var(--transparant-lichtgroen);
+}
+
+.bg_lichtgroen {
+  background-color: var(--Lichtgroen);
+}
+
+.space {
+  padding: 5rem 1.5rem;
+}
+
+/* extra ruimte onder een titel of bodytekst */
+.extraSpace {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+:root {
+  --Zwart: rgba(26, 26, 26, 100);
+  --Groen: rgba(135, 150, 52, 1);
+  --Rood: rgba(159, 37, 58, 1);
+  --Lichtgroen: rgba(228, 236, 194, 1);
+  --transparant-lichtgroen: rgba(228, 236, 194, 0.4);
+  --Bruin: rgba(115, 90, 38, 1);
+}
+
+a {
+  text-decoration: none;
+}
+
+.groenKleur {
+  color: var(--Groen);
+}
+
+.bruinKleur {
+  color: var(--Bruin);
+}
+
+main {
+  padding-top: 90px;
+}
+
+/******************************************************************/
+/* Fonts /* /* Fonts /* /* Fonts /* /* Fonts /* /* Fonts /* /* Fonts /* 
+/******************************************************************/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+p,
+label,
+input,
+button,
+nav a,
+header li,
+.koopKaarten ul li,
+.organisatie ul li,
+.ConcertInfo dl,
+.uitvoerenden a div,
+a,
+header li a,
+main li {
+  font-family: "Montserrat", sans-serif;
+}
+
+h1 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0.08rem;
+  line-height: 2rem;
+  text-transform: uppercase;
+  color: white;
+}
+
+h2 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  letter-spacing: 0.08rem;
+  text-transform: uppercase;
+  color: var(--Rood);
+}
+
+h3,
+.koopKaarten ul li,
+.organisatie ul li h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: 0.08rem;
+}
+
+h4 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08rem;
+}
+
+.sliderConcerten h4 {
+  font-size: 14px;
+}
+
+h5 {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+section > p {
+  margin-bottom: 1em !important;
+}
+
+p,
+label,
+input,
+button,
+.ConcertInfo dl,
+.uitvoerenden a div,
+a {
+  font-size: 1.15rem;
+  font-weight: 500;
+  line-height: 2.2rem;
+  margin: 0;
+}
+
+/* .uitvoerenden a div {
+} */
+
+.overigeVrijwillegers .checkMarks ul li::before {
+  background-color: var(--Rood);
+}
+
+/******************************************************************/
+/* Buttons /* /* Buttons /* /* Buttons /* /* Buttons /* /* Buttons /* 
+/******************************************************************/
+
+/* ROOD */
+.btn_rood {
+  background-color: var(--Rood);
+  padding: 0.4rem 2rem;
+  width: fit-content;
+  color: white;
+  text-decoration: none;
+  border-radius: 0 50px 50px 0;
+  display: inline-block;
+  border: 0.2rem solid var(--Rood);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn_rood:hover,
+.swiper-slide a:hover .btn_rood,
+.tweeXColumn a:hover .btn_rood {
+  border: 0.2rem solid var(--Rood) !important;
+  color: var(--Rood);
+  background-color: transparent;
+}
+
+/* BRUIN */
+.btn_bruin {
+  background-color: var(--Bruin);
+  padding: 0.4rem 2rem;
+  width: fit-content;
+  color: white !important;
+  text-decoration: none;
+  border-radius: 0 50px 50px 0;
+  display: inline-block;
+  border: 0.2rem solid var(--Bruin);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn_bruin:hover {
+  border: 0.2rem solid var(--Bruin) !important;
+  color: var(--Bruin)!important;
+  background-color: transparent;
+}
+
+/* ROOD BORDER */
+.btn_border {
+  background-color: transparent;
+  padding: 0.4rem 2rem;
+  width: fit-content;
+  color: var(--Rood);
+  text-decoration: none;
+  border-radius: 50px 0 0 50px;
+  display: inline-block;
+  border: 0.2rem solid var(--Rood);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  cursor: pointer;
+}
+
+.btn_border:hover {
+  border: 0.2rem solid transparent;
+  color: white;
+  background-color: var(--Rood);
+}
+
+/* GROEN */
+.btn_groen {
+  background-color: var(--Groen);
+  padding: 0.4rem 2rem;
+  width: fit-content;
+  color: white;
+  text-decoration: none;
+  border-radius: 0 50px 50px 0;
+  display: inline-block;
+  border: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  border: 0.2rem solid transparent;
+}
+
+.btn_groen:hover {
+  border: 0.2rem solid var(--Groen);
+  color: var(--Groen);
+  background-color: transparent;
+}
+
+.wpcf7-submit {
+  background-color: var(--Groen);
+  padding: 0.4rem 2rem;
+  width: fit-content;
+  color: white;
+  text-decoration: none;
+  border-radius: 0 50px 50px 0;
+  display: inline-block;
+  border: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  border: 0.2rem solid transparent;
+  margin-bottom: 0;
+}
+
+.wpcf7-submit:hover {
+  border: 0.2rem solid var(--Groen);
+  color: var(--Groen);
+  background-color: transparent;
+}
+
+.btn_border.reverseBorder {
+  border-radius: 0px 50px 50px 0;
+}
+
+.doubleBtn {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.link,
+.linksText a[href^="mailto:"] {
+  color: var(--Rood);
+  text-decoration: underline;
+}
+
+/* ZWART LINK */
+.linkZwart {
+  color: var(--Zwart);
+}
+
+.linkZwart:hover {
+  text-decoration: none;
+}
+
+.btn_underline {
+  border-bottom: 1px solid var(--Zwart) !important;
+  color: var(--Zwart);
+  background: transparent;
+  text-align: left;
+  font-size: 20px;
+  padding-bottom: 8px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 9px;
+  padding-left: 0;
+  cursor: pointer;
+}
+
+.btn_underline:hover {
+  border-bottom: 1px solid transparent;
+}
+
+/******************************************************************/
+/* Header /* /* Header /* /* Header /* /* Header /* /* Header /* 
+/******************************************************************/
+header {
+  height: 90px;
+  position: fixed;
+  background: #fff;
+  width: 100%;
+  left: 0;
+  right: 0;
+  align-items: center;
+  display: flex;
+  z-index: 999999999;
+}
+
+header > section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: row;
+  width: 100%;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 1.5rem;
+}
+
+header a {
+  line-height: 0;
+}
+
+header a img {
+  height: 4.5rem;
+}
+
+header nav {
+  display: flex;
+  gap: 2rem;
+}
+
+header nav a {
+  color: var(--Zwart);
+  text-transform: uppercase;
+  font-size: small;
+  letter-spacing: 0.08rem;
+}
+
+header ul {
+  display: flex;
+  list-style-type: none;
+  gap: 2rem;
+  padding: 0;
+}
+
+header section:nth-of-type(1) ul {
+  display: flex;
+  gap: 2rem;
+  list-style-type: none;
+  align-items: center;
+  position: relative;
+  overflow: visible;
+}
+
+/* ---------------------- Menu ---------------------- */
+
+.menu-menu-container ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  flex-direction: row;
+  gap: 2em;
+}
+
+header li a {
+  font-size: 0.9rem;
+  font-weight: 400;
+  text-transform: uppercase;
+  color: var(--Zwart);
+  transition: all 0.6s ease;
+}
+
+header .menu-item:hover > a {
+  color: var(--Groen);
+}
+
+#menu-menu ul {
+  display: none;
+  position: absolute;
+  z-index: 99999;
+  background: var(--Wit);
+  padding: 15px;
+  width: max-content;
+  transition: 0.2s ease;
+}
+
+#menu-menu li:hover > ul {
+  display: block;
+  /* top: 1em; */
+  box-shadow: var(--shadow);
+  margin-top: 0px;
+
+  background-color: white;
+  padding-top: 10px;
+}
+
+#menu-menu li.menu-item-has-children > a::after {
+  content: "\f107";
+  font-family: FontAwesome;
+  font-weight: normal;
+  font-style: normal;
+  margin: 0px 0px 0px 10px;
+  text-decoration: none;
+}
+
+.current-menu-item > a {
+  color: var(--Groen) !important;
+}
+
+/* -------------------- End menu -------------------- */
+
+.mobile-nav {
+  display: none !important;
+}
+
+@media (max-width: 1254px) {
+  /*------------ mobiel nav -----------------*/
+
+  .fa-user {
+    font-size: 1.4rem;
+  }
+
+  .menu-desktop {
+    display: none;
+  }
+
+  header section:nth-of-type(2) nav ul {
+    gap: 0rem !important;
+  }
+
+  .fa-user {
+    width: 40px;
+  }
+
+  .mobile-nav {
+    display: block !important;
+    background-color: var(--Wit) !important;
+    width: 40px !important;
+  }
+
+  .header-bottom {
+    padding: 0em 1em;
+  }
+
+  .header-bottom > .menu-header-menu-container {
+    display: none;
+  }
+
+  header .mobile-nav ul {
+    flex-direction: column;
+  }
+
+  header .inlog p {
+    display: none;
+  }
+
+  header .inlog svg {
+    width: 30px;
+  }
+
+  .container {
+    max-width: 1050px;
+    width: 90%;
+    margin: auto;
+  }
+
+  .navbar {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+  }
+
+  .nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 62px;
+  }
+
+  .navbar .menu-items {
+    display: flex;
+  }
+
+  .navbar .nav-container li {
+    list-style: none;
+  }
+
+  .navbar .nav-container a {
+    text-decoration: none;
+    color: #0e2431;
+    font-weight: 500;
+    font-size: 1.2rem;
+    padding: 0.7rem;
+  }
+
+  .navbar .nav-container a:hover {
+    font-weight: bolder;
+  }
+
+  .nav-container {
+    display: block;
+    position: relative;
+    height: 60px;
+  }
+
+  .nav-container .checkbox {
+    position: absolute;
+    display: block;
+    height: 32px;
+    width: 32px;
+    top: 15px;
+    right: 6px;
+    z-index: 999 !important;
+    opacity: 0;
+    cursor: pointer;
+  }
+
+  .nav-container .hamburger-lines {
+    display: block;
+    height: 26px;
+    width: 32px;
+    position: absolute;
+    top: 17px;
+    right: 0px;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .nav-container .hamburger-lines .line {
+    display: block;
+    height: 4px;
+    width: 100%;
+    border-radius: 10px;
+    background: #0e2431;
+  }
+
+  .nav-container .hamburger-lines .line1 {
+    transform-origin: 0% 0%;
+    transition: transform 0.4s ease-in-out;
+  }
+
+  .nav-container .hamburger-lines .line2 {
+    transition: transform 0.2s ease-in-out;
+  }
+
+  .nav-container .hamburger-lines .line3 {
+    transform-origin: 0% 100%;
+    transition: transform 0.4s ease-in-out;
+  }
+
+  .navbar .menu-items {
+    padding-top: 20px;
+    box-shadow: inset 0 0 2000px rgba(255, 255, 255, 0.5);
+    height: 100vh;
+    width: 100vw;
+    transform: translate(-200%);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.5s ease-in-out;
+    text-align: center;
+    background-color: #fff;
+    right: -2.5rem;
+    position: absolute;
+    top: -1em;
+  }
+
+  .navbar .menu-items li {
+    margin-bottom: 0.6rem;
+    font-size: 1.5rem;
+    font-weight: 500;
+  }
+
+  .nav-container input[type="checkbox"]:checked ~ .menu-items {
+    transform: translateX(calc(0% - 0.85rem));
+    /* right: -120vw; */
+  }
+
+  .nav-container input[type="checkbox"]:checked ~ .hamburger-lines .line1 {
+    transform: rotate(45deg);
+  }
+
+  .nav-container input[type="checkbox"]:checked ~ .hamburger-lines .line2 {
+    transform: scaleY(0);
+  }
+
+  .nav-container input[type="checkbox"]:checked ~ .hamburger-lines .line3 {
+    transform: rotate(-45deg);
+  }
+
+  .nav-container input[type="checkbox"]:checked ~ .logo {
+    display: none;
+  }
+
+  ul.sub-menu {
+    display: none;
+  }
+
+  .menu-item-has-children:hover .sub-menu,
+  .menu-item-has-children:active .sub-menu {
+    display: block;
+  }
+
+  .menu-item-has-children > a::after {
+    content: "\f107";
+    font-family: FontAwesome;
+    font-weight: normal;
+    font-style: normal;
+    margin: 0px 0px 0px 10px;
+    text-decoration: none;
+  }
+}
+
+/******************************************************************/
+/* ATF-Home /* /* ATF-Home /* /* ATF-Home /* /* ATF-Home /* /* ATF-Home /* 
+/******************************************************************/
+
+.atf {
+  display: flex;
+  flex-direction: column;
+}
+
+.atf > img {
+  width: 100vw;
+  height: 50vh;
+  object-fit: cover;
+}
+
+.atf h1 {
+  margin: 0;
+  padding: 2rem 0;
+  text-align: center;
+  background-color: var(--Groen);
+}
+
+/******************************************************************/
+/* aankomende_concerten /* /* aankomende_concerten /* /* aankomende_concerten /* 
+/******************************************************************/
+
+.aankomende_concerten h3 {
+  text-transform: uppercase;
+  min-height: 70px;
+}
+
+.swiper-wrapper,
+.concerthistorie ul {
+  padding: 0;
+}
+
+/* .aankomendeConcerten-wrapper, */
+.tweeXColumn ul,
+.concerthistorie ul {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  list-style: none;
+  gap: 3rem;
+  padding: 0;
+}
+
+/* 
+.aankomendeConcerten-slide, */
+.tweeXColumn ul li,
+.concerthistorie ul li {
+  flex: 1 1 30%;
+  box-sizing: border-box;
+  display: flex;
+  gap: 1.5rem;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.tweeXColumnXtitel {
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+}
+
+.swiper-slide img,
+.tweeXColumn ul li img {
+  margin-bottom: 1rem;
+}
+
+.swiper-slide a,
+.tweeXColumn ul li a,
+.concerthistorie ul li a {
+  transition: transform 0.5s ease; /* Voeg een overgang toe voor de schaalverandering */
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  color: var(--Zwart);
+  /* width: 100%; */
+}
+
+.swiper-slide a {
+  gap: 0;
+}
+
+.swiper-slide a > * {
+  margin-bottom: 0.3rem;
+}
+
+.swiper-slide a > p {
+  margin: 22px 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.concerthistorie ul li a {
+  height: 100%;
+  overflow-y: hidden;
+}
+
+/* .swiper-slide a > p,
+.tweeXColumn ul li a > p{
+    margin: 1rem 0;
+} */
+
+.titelButton {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.aankomende_concerten {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.aankomende_concerten > a {
+  display: none !important;
+}
+
+.aankomende_concerten .swiper .swiper-slide section p {
+  margin: 22px 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.tweeXColumn a div {
+  position: relative;
+  overflow: hidden; /* Verberg alles wat buiten de container valt */
+  width: 100%;
+  height: 15rem;
+}
+
+.tweeXColumn a div:nth-child(1) {
+  height: 400px;
+  margin-bottom: 50px;
+}
+
+/* Stijl voor de div rond de afbeelding */
+.swiper-slide a div,
+.posterhistorie a div img {
+  position: relative;
+  overflow: hidden; /* Verberg alles wat buiten de container valt */
+  width: 100%;
+  height: 14rem;
+  margin-bottom: 1rem;
+}
+
+/* Stijl voor de afbeelding */
+.swiper-slide a div img,
+.tweeXColumn a div img,
+.posterhistorie a div img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Zorgt ervoor dat de afbeelding volledig past en goed bijsnijdt */
+  transition: transform 0.3s ease; /* Smooth transition voor de zoom */
+}
+
+/* Zoom-in effect op hover */
+.swiper-slide a:hover div img,
+.tweeXColumn a:hover div img {
+  transform: scale(1.1); /* Zoom de afbeelding in */
+}
+
+.aankomende_concerten .swiper-slide a {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+  width: 100%;
+}
+
+/* min width 768px */
+
+@media (min-width: 1100px) {
+  .aankomende_concerten_slider {
+    flex-wrap: wrap;
+  }
+}
+/******************************************************************/
+/* 1xColumn /* /* 1xColumn /* /* 1xColumn /* /* 1xColumn /* /* 1xColumn /*
+/******************************************************************/
+
+.eenXColumn {
+  display: flex;
+  flex-direction: row;
+  gap: 3rem;
+  flex: 1;
+  width: 100%;
+
+  section > p {
+    /* background-color: red; */
+    margin: 1.5rem 0;
+  }
+}
+
+.eenXColumn section {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.eenXColumn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/******************************************************************/
+/* Nieuws /*  /* Nieuws /*  /* Nieuws /*  /* Nieuws /*  /* Nieuws /*  
+/******************************************************************/
+
+/* .nieuws {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+} */
+
+/******************************************************************/
+/* Algemene voorwaarden /*  /* Algemene voorwaarden /*  /* Algemene voorwaarden /*  
+/******************************************************************/
+
+.privacy section > article { 
+  display: none; 
+}
+
+
+/******************************************************************/
+/* Call to action Banner /*  /* Call to action Banner /*  /* Call to action Banner /*  
+/******************************************************************/
+
+.CTA {
+  display: flex;
+  flex-direction: row;
+  gap: 3rem;
+  flex: 1;
+  width: 100%;
+
+  section > p {
+    /* background-color: red; */
+    margin: 1.5rem 0;
+  }
+}
+
+.CTA section {
+  width: 50%;
+}
+
+.CTA section > a {
+  margin-top: auto; /* Duwt de knop naar de onderkant van de sectie */
+}
+
+.nieuwsbrief {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.nieuwsbrief h2,
+.nieuwsbrief h3 {
+  width: 80%;
+}
+
+.CTA h2 {
+  color: var(--Zwart);
+}
+
+.CTA form {
+  /* background-color: red; */
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 80%;
+}
+
+form input {
+  border: none;
+  border-bottom: 0.1rem solid var(--Zwart);
+  background-color: transparent;
+  margin-bottom: 1rem;
+  outline: none;
+  width: 100%;
+}
+
+.nieuwsbrief form a {
+  text-decoration: underline;
+  color: var(--Zwart);
+}
+
+input[type="checkbox"] {
+  transform: scale(1.5); /* Verander de waarde om de grootte aan te passen */
+  margin-right: 0.5rem;
+  background-color: red;
+  /* margin-bottom: 3rem; */
+}
+
+/******************************************************************/
+/* Footer /* /* Footer /* /* Footer /* /* Footer /* /* Footer /* 
+/******************************************************************/
+
+.footerTop section:last-of-type > img {
+  width: 16rem;
+  max-width: 100%; /* Zorgt ervoor dat het logo niet groter wordt dan zijn container */
+  height: auto;
+  margin-bottom: 80px;
+}
+
+.footerTop {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between; /* Ruimte tussen de items */
+}
+
+.footer-item {
+  box-sizing: border-box; /* Zorgt ervoor dat padding en borders in de breedte worden meegerekend */
+  padding: 0;
+  list-style-type: none;
+  width: fit-content;
+  color: var(--Zwart);
+}
+
+.footerTop .footer-item:nth-of-type(2) a p {
+  font-weight: 600;
+  color: var(--Zwart);
+  background-color: black;
+}
+
+.footer-item a {
+  color: var(--Zwart);
+  text-decoration: underline;
+}
+
+.footer-item a:hover {
+  color: rgba(0, 0, 0, 0.78);
+  text-decoration: underline;
+}
+
+.footer-item:nth-of-type(2) li a:visited {
+  color: black;
+}
+
+/* socials + logo */
+.footerTop section:last-of-type {
+  display: flex;
+  flex-direction: column;
+  /* gap: 2rem; */
+}
+
+.footer-menu {
+  margin-top: 27px;
+}
+
+.footer-item ul:last-child {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.footerTop section:last-of-type ul li p {
+  font-size: 2rem;
+}
+
+@media (max-width: 1254px) {
+  .footer-item {
+    min-width: 45%;
+  }
+
+  .footerTop {
+    gap: 4rem;
+  }
+}
+
+@media (max-width: 840px) {
+  .footer-item {
+    min-width: 95%;
+  }
+
+  .footerTop {
+    gap: 4rem;
+  }
+
+  .CTA form,
+  .nieuwsbrief h2,
+  .nieuwsbrief h3 {
+    width: 100%;
+  }
+
+  .tweeXColumn a div:nth-child(1) {
+    height: auto;
+    margin-bottom: 20px;
+  }
+}
+
+/* Voor mobiele weergave */
+
+/******************************************************************/
+/* FooterBottom /* /* FooterBottom /* /* FooterBottom /* /* FooterBottom /* 
+/******************************************************************/
+
+.footerBottom {
+  background-color: var(--Zwart);
+  padding: 1.5rem;
+  height: fit-content;
+}
+
+.footerBottom ul {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  list-style-type: none;
+  padding: 0;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.footerBottom h5 {
+  color: white;
+}
+
+.footerBottom ul li {
+  display: flex;
+  align-items: center; /* Centreert de items verticaal binnen de ul */
+  gap: 1rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.footerBottom ul li a {
+  display: inline-flex;
+  align-items: center; /* Centreert de tekst en de separator verticaal */
+}
+
+.footerBottom ul li a::after {
+  content: " | "; /* De separator die je wilt toevoegen */
+  color: white; /* Kleur van de separator */
+  margin-left: 1rem;
+}
+
+.footerBottom ul li a:last-child::after {
+  content: ""; /* Verwijder de separator na het laatste item */
+}
+
+@media (max-width: 1220px) {
+  .footerBottom ul {
+    gap: 1rem;
+    height: 100%;
+  }
+
+  .footerBottom ul li:nth-child(3) {
+    flex-basis: 100%; /* Zet de breedte op 100% zodat de derde li op een nieuwe regel komt */
+  }
+}
+
+@media (max-width: 950px) {
+  .footerBottom ul li:nth-child(2) {
+    flex-basis: 100%; /* Zet de breedte op 100% zodat de derde li op een nieuwe regel komt */
+    flex-wrap: wrap;
+    gap: 0.2rem 1rem;
+  }
+}
+
+@media only screen and (min-width: 168px) and (max-width: 768px) {
+  /* header nav{
+    display: none;
+  } */
+
+  .tweeXColumn ul {
+    flex-direction: column;
+    gap: 5rem;
+  }
+}
+
+@media only screen and (min-width: 168px) and (max-width: 900px) {
+  .eenXColumn,
+  .reverse {
+    flex-direction: column;
+  }
+
+  .overzichtDirigenten div {
+    flex-direction: column;
+    gap: 2rem !important;
+  }
+
+  .eenXColumn section {
+    width: 100%; /* Zorg ervoor dat de secties 100% breedte nemen */
+  }
+
+  .eenXColumn img {
+    width: 100%; /* De afbeelding vult de volledige breedte */
+    height: auto; /* Houd de verhouding correct */
+  }
+
+  .CTA {
+    flex-direction: column;
+  }
+
+  .CTA section {
+    width: 100%;
+  }
+
+  .CTA section:nth-of-type(2) {
+    display: none;
+  }
+}
+
+@media only screen and (max-width: 1099px) {
+  .titelButton a {
+    display: none;
+  }
+
+  .aankomende_concerten > a {
+    display: flex !important;
+    width: auto;
+    border-radius: 0;
+    text-align: center;
+    justify-content: center;
+  }
+
+  .aankomende_concerten .titelButton > a {
+    display: none !important;
+  }
+
+  .swiper-slide a div {
+    height: 20rem !important;
+  }
+}
+
+.atf.bannerImg > img {
+  height: 226px;
+}
+
+.introtekst {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/******************************************************************/
+/* Lees verder dropdown  /* 
+/******************************************************************/
+
+.PaulIntroDropdown section:first-of-type img {
+  width: 80%;
+  height: 24rem;
+}
+
+@media only screen and (max-width: 1200px) {
+  .PaulIntroDropdown section:first-of-type img {
+    width: 100%;
+    height: 22rem;
+  }
+}
+
+/******************************************************************/
+/* VIDEO  /* 
+/******************************************************************/
+
+.banner video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/******************************************************************/
+/* Telefoon lettergrote  /* 
+/******************************************************************/
+
+@media only screen and (max-width: 565px) {
+
+  .atf.bannerImg > img {
+    height: 126px;
+  }
+  h1 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: 0.08rem;
+    line-height: 2rem;
+    text-transform: uppercase;
+    color: white;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  /* Kan evt nog kleiner gemaakt worden */
+
+  /* h3,.koopKaarten ul li {
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: 0.08rem;
+}
+
+h4{
+  font-size: 1.25rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08rem;
+}
+
+h5{
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+
+p, label, input, button,  .ConcertInfo dl,   .uitvoerenden a div, a{
+  font-size: 1.15rem;
+  font-weight: 400;
+  line-height: 2.2rem;
+  margin: 0;
+} */
+}
+
+.roodKleur h1 {
+  background-color: var(--Rood);
+}
+
+.rowsRood article:first-of-type {
+  border-top: 0.2rem solid var(--Rood) !important;
+}
+
+.rowsRood article {
+  border-bottom: 0.2rem solid var(--Rood) !important;
+}
+
+.tweeColumnXa ul li div:first-of-type {
+  height: 15rem;
+}
+
+.tweeColumnXa ul li div img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.tweeColumnXa ul li {
+  gap: 1.5rem;
+}
+
+.videoHH {
+    height: 15rem;
+}
+
+/* main .eenXColumn ul li{
+    list-style-type: armenian;
+    
+} */
+
+/* .checkMarks{
+    margin: 1.5rem 0;
+} */
+
+.checkMarks ul{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem !important;
+    list-style-type: none;
+    padding: 0;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.checkMarks ul li{
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.15rem;
+    line-height: 2rem;
+}
+
+.checkMarks ul li::before{
+    /* list-style-type: armenian;  */
+
+    font-family: "Font Awesome 6 Free"; /* Zorgt ervoor dat het Font Awesome-icoon wordt gebruikt */
+    content: "\f00c"; /* Unicode voor het Font Awesome vinkje */
+    font-weight: 900;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px; /* Bepaal de grootte van het vierkant */
+    height: 24px; /* Maak het vierkant */
+    background-color: var(--Bruin);
+    color: white; /* Kleur van het vinkje */
+    font-size: 16px; /* Pas de icoongrootte aan */
+    margin-right: 0.8rem;
+}
+
+ol{
+    font-family: "Montserrat", sans-serif;
+    list-style-position: inside;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+    font-size: 1.15rem;
+}
+
+
+/* alle linkjes in een p tekst */
+p a {
+    color: var(--Zwart); /* Verandert de tekstkleur naar rood */
+    font-weight: 500;
+}
+
+p a:hover{
+    text-decoration: underline;
+}
+
+.swiper-wrapper .swiper-slide .swiperDirigentenImg{
+    height: 19rem;
+}
+
+/* Concert Slider Styles */
+.aankomende_concerten .swiper {
+    width: 100%;
+    height: 100%;
+}
+
+@media only screen and (max-width: 768px){
+    .aankomende_concerten .swiper {
+        overflow: visible;
+    }
+}
+
+.aankomende_concerten .swiper-wrapper {
+    display: flex;
+    /* grid-template-columns: repeat(3, 1fr); */
+    gap: 2em;
+}
+
+.aankomende_concerten .swiper-slide {
+    height: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.aankomende_concerten .swiper-slide a {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.aankomende_concerten .swiper-slide a div {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    height: 14rem;
+}
+
+.aankomende_concerten .swiper-slide a div img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.aankomende_concerten .swiper-slide a:hover div img {
+    transform: scale(1.1);
+}
+
+/* .aankomende_concerten .swiper-button-next,
+.aankomende_concerten .swiper-button-prev, */
+.aankomende_concerten .swiper-pagination {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .aankomende_concerten .swiper-wrapper {
+        display: flex;
+        grid-template-columns: none;
+    }
+
+    .aankomende_concerten .swiper-slide {
+        width: 100% !important;
+    }
+
+    .aankomende_concerten .swiper-button-next,
+    .aankomende_concerten .swiper-button-prev,
+    .aankomende_concerten .swiper-pagination {
+        display: flex;
+    }
+
+    .aankomende_concerten .swiper-button-next,
+    .aankomende_concerten .swiper-button-prev {
+        background-color: var(--Rood);
+        width: 3rem;
+        height: 3rem;
+        /* border-radius: 50%; */
+    }
+
+    .aankomende_concerten .swiper-button-next:after,
+    .aankomende_concerten .swiper-button-prev:after {
+        font-size: 2rem;
+        color: white;
+    }
+
+    .aankomende_concerten .swiper-pagination-bullet-active {
+        background: var(--Rood);
+    }
+
+    .aankomende_concerten .view-all-btn {
+        display: none;
+    }
+}

@@ -1,0 +1,384 @@
+  
+  .bannerConcert{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    background-color: var(--Groen);
+    max-width: 1280px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 1.5rem;
+  }
+  
+  .TitelBannerConcert{
+    background-color: var(--Groen);
+}
+
+.TitelBannerConcert a{
+  text-decoration: underline;
+  color: white;
+}
+
+.TitelBannerConcert a i{
+  margin-left: 0.5rem;
+}
+
+@media only screen and (max-width: 350px) {
+  .TitelBannerConcert a{
+    margin: 1.5rem 0;
+  }
+}
+
+
+  
+  /******************************************************************/
+/* Koopkaarten /* /* Koopkaarten /* /* Koopkaarten /* /* Koopkaarten /* 
+/******************************************************************/
+
+.koopKaarten article {
+    display: flex;
+    flex: wrap;
+    flex-direction: row;
+    justify-content: space-between;
+    /* gap: 2rem; */
+    align-items: center;
+    /* border-top: 0.2rem solid var(--Rood); */
+    border-bottom: 0.2rem solid var(--Bruin);
+    padding: 2rem 0;
+    width: 100%;
+}
+
+.koopKaarten h2{
+  margin-bottom: 1.5rem;
+}
+
+.koopKaarten article:first-of-type{
+   border-top: 0.2rem solid var(--Bruin); 
+}
+
+.koopKaarten article ul {
+    display: flex;
+    list-style-type: none;
+    gap: 3rem;
+    padding: 0;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.koopKaarten article ul li{
+    display: inline-flex; /* Zorgt ervoor dat li-elementen hun inhoud volgen */
+    /* white-space: nowrap; */
+    max-width: fit-content;
+}
+
+.koopKaarten article ul li:first-of-type h3{
+  font-weight: 600;
+}
+
+.geschiedenis_download ul li{
+    max-width: 100% !important;
+    width: 100% !important;
+}
+
+
+@media only screen and (min-width: 168px) and (max-width: 1060px) {
+ 
+    .koopKaarten article ul{
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+  
+    .koopKaarten .geschiedenis_download ul li a{
+        flex-direction: column;
+        align-items: baseline;
+    }
+  
+  }
+
+
+@media only screen and (min-width: 168px) and (max-width: 600px) {
+
+
+    .koopKaarten article {
+   
+        flex-direction: column;
+        align-items: start;
+        gap: 0.8rem;
+    }
+
+    .koopKaarten article a{
+        border-radius: 0 50px 50px 0;
+    }
+  
+  
+  }
+
+  dd {
+    margin-bottom: 1em;
+  }
+
+  .ConcertInfo dl ul{
+    padding: 0;
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .ConcertInfo dl ul li{
+    margin-bottom: -0.5rem;
+  }
+
+  .ConcertInfo dl dt{
+    font-weight: 600;
+  }
+
+  .IntroInfoConcert{
+    display: flex;  
+    width: 100%;
+    gap: 8rem;
+  }
+
+  .IntroInfoConcert > section:first-of-type{
+    flex-basis: 60%;
+  }
+
+  .IntroInfoConcert > section:nth-of-type(2){
+    flex-basis: 40%;
+  }
+
+  .uitvoerenden{
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+
+    position: relative;
+    transition: max-height 0.6s ease, overflow 0.6s ease;
+    max-height: fit-content;
+  }
+
+  .uitvoerenden li{
+    border-top: 0.2rem solid var(--Rood);
+    display: flex;
+    padding: 1.2rem 0;
+  }
+
+  .uitvoerenden li a{
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+  }
+
+
+
+  .uitvoerenden li img{
+    width: 4rem;
+    height: 4rem !important;
+    object-fit: cover;
+  }
+
+  .uitvoerenden a div{
+    line-height: 1.5rem;
+  }
+
+  .uitvoerenden a div:hover{
+    text-decoration: underline;
+    color: var(--Rood);
+  }
+
+  .uitvoerenden span{
+    color: var(--Rood);
+  }
+
+  .ConcertInfo h4{
+    font-size: 1.2rem;
+    font-weight: 600;
+    line-height: 2.2rem;
+    margin: 0;
+    text-transform: capitalize;
+    letter-spacing: 0;
+    margin-top: 4rem;
+  }
+
+  .uitvoerenden a{
+    color: var(--Zwart);
+  }
+
+  @media only screen and (max-width: 1010px) {
+    .IntroInfoConcert{
+        flex-direction: column;
+    }
+
+    .ConcertInfo{
+        display: flex;
+        flex-direction: row;
+    }
+
+    .ConcertInfo dl{
+        width: 55%;
+    }
+
+    .ConcertInfo > section{
+        width: 45%;
+    }
+
+    .ConcertInfo h4{
+      margin-top: 1rem;
+      margin-bottom: 0.5rem;
+  }
+  }
+
+  @media only screen and (max-width: 772px) {
+    .ConcertInfo{
+        flex-direction: column;
+    }
+
+    .ConcertInfo dl, .ConcertInfo > section{
+        width: 100%;
+    }
+
+  }
+
+
+  .show-more {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+    border: none;
+    background: none;
+    padding: 0;
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.2rem;
+    color: var(--Bruin);
+}
+
+.show-more .fa-minus {
+    display: none;
+}
+
+.show-more.active .fa-plus {
+    display: none;
+}
+
+.show-more.active .fa-minus {
+    display: inline-block;
+}
+
+/* Alleen op schermen tot 768px beperken we de hoogte van de lijst */
+@media only screen and (max-width: 772px) {
+    .uitvoerenden {
+        max-height: 19.5rem; /* Hoogte genoeg voor 3 items */
+        overflow: hidden;
+        transition: max-height 0.3s ease, overflow 0.3s ease;
+    }
+
+    /* Toon de "Show more" knop alleen op mobiel formaat */
+    .show-more {
+        display: block;
+    }
+}
+
+
+.swiperReview h2{
+    color: var(--Bruin);
+}
+
+.ContactVraag{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.subheadingXheading{
+  width: 55%;
+}
+
+.subheadingXheading span{
+  font-weight: 500;
+  text-transform: uppercase;
+  color: var(--Rood);
+  }
+
+  .subheadingXheading{
+    color: var(--Bruin);
+  }
+
+@media only screen and (max-width: 1045px) {
+  .subheadingXheading{
+    width: 100%
+  }
+}
+
+  /******************************************************************/
+/* Organisatie /* /* Organisatie /* /* Organisatie /* /* Organisatie /* 
+/******************************************************************/
+
+.organisatie table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.organisatie table tr {
+  border-bottom: 0.2rem solid var(--Bruin);
+  padding: 2rem 0;
+}
+
+.organisatie table tr:first-of-type {
+  border-top: 0.2rem solid var(--Bruin);
+}
+
+.organisatie table td {
+  padding: 2rem 0;
+  font-size: 1.2rem;
+  font-weight: 500;
+  letter-spacing: 0.08rem;
+  vertical-align: middle;
+  font-family: "Montserrat", sans-serif;
+}
+
+.organisatie table td:first-of-type h3 {
+  font-weight: 600;
+  margin: 0;
+}
+
+.organisatie table td:nth-child(2) {
+  min-width: 300px;
+}
+
+.organisatie table td:last-of-type {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.organisatie table td i {
+  margin-top: 5px;
+}
+
+.organisatie h2 {
+  margin-bottom: 1.5rem;
+}
+
+@media only screen and (min-width: 168px) and (max-width: 1060px) {
+  .organisatie table {
+    display: block;
+  }
+
+  .organisatie table tr {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .organisatie table td {
+    padding: 0.5rem 0;
+  }
+
+  .organisatie table td:nth-child(2) {
+    min-width: unset;
+  }
+}

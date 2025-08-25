@@ -1,0 +1,179 @@
+.eenXColumn.reverse{
+flex-direction: row-reverse;
+}
+
+.eenXColumn ul{
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 1.5rem;
+}
+
+/* pakt deze code niet*/
+.checklist ul{
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  background-color: aqua;
+}
+
+.checklist li{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.checklist li i{
+    background-color: var(--Bruin);
+    color: white;
+    padding: 0.5rem 0.6rem;
+    height: fit-content;
+    font-size: 1.5rem;
+}
+
+.overOns h2{
+    color: var(--Bruin);
+}
+
+/* .eenXColumn.reverse h2{
+    margin-bottom: 1.5rem;
+} */
+
+.btn_border.btnDownload{
+    border-radius: 0;
+    min-width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    border-left: none;
+    border-right: none;
+    padding: 1.5rem 0;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.btn_border.btnDownload:hover{
+  background-color: transparent;
+  color: var(--Rood);
+  font-weight: 600;
+  border-top: 0.2rem solid var(--Rood);
+  border-bottom: 0.2rem solid var(--Rood);
+}
+
+.btn_border.btnDownload span:first-of-type{
+    /* margin-right: auto; */
+    text-decoration: underline;
+}
+
+.overzichtDirigenten{
+    margin-top: 4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.overzichtDirigenten ul {
+    display: flex;               
+    justify-content: space-between; 
+    padding: 0;                 
+    list-style-type: none;       
+    margin: 0;
+    margin-bottom: 2rem;
+  }
+  
+  .overzichtDirigenten li {
+    flex: 1;                     
+    margin: 0 10px;              
+  }
+  
+  .overzichtDirigenten img {
+    width: 100%;                 
+    height: 15rem; 
+    object-fit: cover;               
+  }
+
+
+
+  .overzichtDirigenten > div{
+    display: flex;
+    gap: 6rem;
+    flex: 1;
+  }
+
+  .overzichtDirigenten > div > div{
+    flex: 1;
+  }
+
+  .overzichtDirigenten div p{
+    flex: 1 1;
+  }
+
+  @media only screen and (max-width: 850px) {
+
+    .overzichtDirigenten ul{
+        flex: 1 1;
+    }
+  }
+
+  /* .overOns .mySwiper{
+    background-color: blue;
+  } */
+
+  @media only screen and (min-width: 1400px) {
+    .sliderDirigenten {
+      background-color: rgb(96, 222, 24);
+      /* flex: 1 1 30%; 
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden; */
+}
+
+  }
+
+  .swiperDirigenten{
+    gap: 1.5rem;
+ }
+
+ .titelTekstImg{
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+ }
+
+ .titelTekstImg img{
+    height: 30rem;
+    object-fit: cover;
+ }
+
+
+ @media only screen and (min-width: 168px) and (max-width: 900px){
+  .reverse{
+    flex-direction: column !important;
+}
+ }
+
+.onze-missie-img {
+  width: 100%;
+}
+
+.missie {
+  display: flex;
+  gap: 2rem;
+}
+
+ @media only screen and (min-width: 900px) {
+  .onze-missie-img {
+    max-width: 350px;
+  }
+
+  .missie {
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 3em;
+  }
+}
